@@ -1,0 +1,6 @@
+{
+  "name": "[BOUTIQUE NAME] — Custom Designer Boutique",
+  "description": "Stitched to your story. Bespoke Aari & Bridal Blouses, Saree Conversion, Lehengas, Kids' & Gents' custom designer wear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
